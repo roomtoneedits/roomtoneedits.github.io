@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-D8Sg2AzrzC/CRJHEw/ku6dBQpqxSzt794G69uQx3XbY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/touch.png"><meta name="theme-color" content="#f4f1ea"><meta property="og:type" content="website"><meta property="og:title" content="room tone."><meta property="og:description" content="Video editing studio. Reels, Shorts, TikTok and long-form."><meta property="og:url" content="https://roomtoneedits.github.io/"><meta property="og:image" content="https://roomtoneedits.github.io/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vB2qfi93jrF2/x8rhxo4dFtfh5M43n11deOsJr1x37g='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/touch.png"><meta name="theme-color" content="#f4f1ea"><meta property="og:type" content="website"><meta property="og:title" content="room tone."><meta property="og:description" content="Video editing studio. Reels, Shorts, TikTok and long-form."><meta property="og:url" content="https://roomtoneedits.github.io/"><meta property="og:image" content="https://roomtoneedits.github.io/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <title>room tone.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Room Tone — short-form video editing studio. Reels, Shorts, TikTok and long-form for creators, brands and experts.">
@@ -501,14 +501,15 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     grid.querySelectorAll(".card").forEach(c=>{ c.hidden = !(f==="all" || c.dataset.cat===f); });
   }));
   const REVIEWS = [
-    {who:["dr.nata_s","dr.nata_s"], role:["orthodontist · medtech","ортодонт · medtech"], tr:true, text:["Thank you for your creative approach to editing. Thanks to you, I want to keep creating content and move forward as a team. I'm so glad I found my person for editing, someone with strong creative thinking and an unconventional approach! 🩷🫶🏻","Спасибо за творческий подход к монтажу. Благодаря тебе появилось желание не забрасывать блогерство и двигаться вперед в команде. Рада, что нашла своего человека в деле монтажа, который обладает сильным креативным мышлением и нестандартным подходом! 🩷🫶🏻"]},
+    {who:["dr.nata_s","dr.nata_s"], role:["orthodontist · medtech","ортодонт · medtech"], tr:"en", text:["Thank you for your creative approach to editing. Thanks to you, I want to keep creating content and move forward as a team. I'm so glad I found my person for editing, someone with strong creative thinking and an unconventional approach! 🩷🫶🏻","Спасибо за творческий подход к монтажу. Благодаря тебе появилось желание не забрасывать блогерство и двигаться вперед в команде. Рада, что нашла своего человека в деле монтажа, который обладает сильным креативным мышлением и нестандартным подходом! 🩷🫶🏻"]},
+    {who:["sprpwrls","sprpwrls"], role:["gamer · unusual, cool games","геймер · необычные, крутые игры"], tr:"ru", text:["It was great working together! Honestly, I'm not the type of creative person who keeps track of every little detail, so I just left the editing completely up to room tone, and I'm so glad I did. It turned out way better than I expected. I'll definitely be coming back!","Было здорово работать вместе! Если честно, я не из тех творческих людей, которые следят за каждой мелочью, поэтому монтаж был полностью на room tone, и это отличное решение. Получилось намного лучше, чем можно было ожидать. Обязательно вернусь ещё!"]},
   ].filter(r=>!(r.soon && /\.github\.io$/.test(location.hostname)));
-  const stage = document.getElementById("stage"), rdots = document.getElementById("rdots"), RN = REVIEWS.length;
-  const revs = REVIEWS.map((r,i)=>{
+  const stage = document.getElementById("stage"), rdots = document.getElementById("rdots"), RC = REVIEWS.length, RLIST = RC === 2 ? REVIEWS.concat(REVIEWS) : REVIEWS, RN = RLIST.length;
+  const revs = RLIST.map((r,i)=>{
     const f = mk("figure","rev" + (r.soon ? " soon" : "")), box = mk("div","in"), q = mk("blockquote"), c = mk("figcaption"), who = mk("span","who"), role = mk("span","role up");
-    const n = mk("div","n"), tip = mk("span"); n.append(mk("span","", String(i+1).padStart(2,"0") + " / " + String(RN).padStart(2,"0")), tip);
+    const n = mk("div","n"), tip = mk("span"); n.append(mk("span","", String(i%RC+1).padStart(2,"0") + " / " + String(RC).padStart(2,"0")), tip);
     c.append(who, role); box.append(n, q, c); f.append(box); stage.append(f);
-    const dot = mk("button"); dot.type = "button"; dot.append(mk("i")); rdots.append(dot);
+    const dot = mk("button"); dot.type = "button"; dot.append(mk("i")); if (i < RC) rdots.append(dot);
     const o = {r, f, q, who, role, tip, dot, hov:0, hovTo:0};
     f.addEventListener("pointerenter", e=>{ if (e.pointerType === "mouse"){ o.hovTo = 1; wake(); } });
     f.addEventListener("pointerleave", ()=>{ o.hovTo = 0; wake(); });
@@ -530,7 +531,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       st2.filter = m > .02 ? "blur(" + (m*1.2*(1-h)).toFixed(2) + "px)" : "none";
       st2.zIndex = 10 - Math.round(a*4); st2.visibility = a >= 1.45 ? "hidden" : "visible";
       o.f.classList.toggle("side", a > .5); o.f.setAttribute("aria-hidden", String(a > .5));
-      o.dot.setAttribute("aria-current", String(a <= .5));
+      if (a <= .5) revs.forEach((x,j)=>{ if (j < RC) x.dot.setAttribute("aria-current", String(j === i % RC)); });
     });
   }
   function tick(now){
@@ -601,7 +602,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     covers.forEach(c=>{
       c.title.textContent = c.w.title[k]; c.img.alt = c.w.title[k]; c.like.replaceChildren(mk("span","", COVER_NOTE[l][c.w.tier]));
     });
-    revs.forEach(v=>{ v.q.textContent = v.r.text[k]; v.who.textContent = v.r.who[k]; v.role.textContent = v.r.role[k]; v.tip.textContent = v.r.tr && !k ? "translated from Russian" : ""; v.dot.setAttribute("aria-label", (k ? "Отзыв: " : "Review: ") + v.r.who[k]); });
+    revs.forEach(v=>{ v.q.textContent = v.r.text[k]; v.who.textContent = v.r.who[k]; v.role.textContent = v.r.role[k]; v.tip.textContent = v.r.tr !== l ? "" : (k ? "перевод с английского" : "translated from Russian"); v.dot.setAttribute("aria-label", (k ? "Отзыв: " : "Review: ") + v.r.who[k]); });
     paint();
     labels();
     copies.forEach(b=>{ b.textContent = t.copy; });
