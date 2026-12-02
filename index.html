@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vB2qfi93jrF2/x8rhxo4dFtfh5M43n11deOsJr1x37g='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/touch.png"><meta name="theme-color" content="#f4f1ea"><meta property="og:type" content="website"><meta property="og:title" content="room tone."><meta property="og:description" content="Video editing studio. Reels, Shorts, TikTok and long-form."><meta property="og:url" content="https://roomtoneedits.github.io/"><meta property="og:image" content="https://roomtoneedits.github.io/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KX1z4NTwzj6nbUVteU7lKz08B53fiLxr1wky+AbZMQo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/touch.png"><meta name="theme-color" content="#f4f1ea"><meta property="og:type" content="website"><meta property="og:title" content="room tone."><meta property="og:description" content="Video editing studio. Reels, Shorts, TikTok and long-form."><meta property="og:url" content="https://roomtoneedits.github.io/"><meta property="og:image" content="https://roomtoneedits.github.io/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <title>room tone.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Room Tone — short-form video editing studio. Reels, Shorts, TikTok and long-form for creators, brands and experts.">
@@ -390,14 +390,12 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     {f:"v12",   cat:"gaming",  client:GC, title:["Valor Mortis, reviewed","Обзор Valor Mortis"], tier:"story"},
     {f:"v01", cat:"brands", client:MD, title:["The moustache cup","Чашка для усов"], tier:"story"},
     {f:"v04",    cat:"experts", client:DE, title:["Smile care is the new beauty","Уход за улыбкой — новая бьюти-рутина"], tier:"signature"},
-    {f:"v14",            cat:"comedy",  client:SU, title:["Golden billion karaoke","Караоке «Золотой миллиард»"], tier:"basic"},
     {f:"v05",   cat:"experts", client:DE, title:["Dentistry by subscription","Стоматология по подписке"], tier:"signature"},
     {f:"v02", cat:"brands", client:MD, title:["The faceted glass","Гранёный стакан"], tier:"story"},
-    {f:"v15",            cat:"comedy",  client:SU, title:["Statistically speaking","Статистически, скорее всего"], tier:"basic"},
     {f:"v09",           cat:"gaming",  client:GC, title:["GTA VI bans furries","GTA VI запрещает фурри"], tier:"story"},
     {f:"v16",    cat:"long", wide:true, client:["YouTube · video essay","YouTube · видеоэссе"], title:["Hustle culture, exposed","Hustle culture: разоблачение работы"], tier:"advanced"},
     {f:"v17",  cat:"long", wide:true, client:["YouTube · video essay","YouTube · видеоэссе"], title:["What Euphoria says about us","Эйфория: посмотрите на себя"], tier:"advanced"}
-  ];
+  ].filter(w=>!w.off);
   const SUBS = {
     "v01": {l:"en", c:[[0,2.1,"In the 19th century a man could ruin"],[2.1,4.6,"his look with a single sip of tea."],[4.66,6.6,"And the moustache was to blame."],[7.3,8.5,"In the Victorian era, a lush moustache"],[8.5,11.3,"was a symbol of manliness."]]},
     "v02": {l:"en", c:[[0,2.44,"Though there's no solid proof she designed it."],[2.44,4.68,"The new glass had to be cheap,"],[4.68,7.2,"durable and fit for mass use."],[7.24,9.3,"So the walls were made thick,"],[9.3,11.9,"and the facets helped wet hands keep a grip."]]},
@@ -407,8 +405,6 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     "v06": {l:"en", c:[[0,1.9,"How do you take over a whole dental niche"],[1.9,4.0,"and hold it for 15 years?"],[4.15,6.8,"General dentists, surgeons, prosthodontists, even orthodontists:"],[6.85,9.2,"everyone in digital dentistry"],[9.2,10.6,"runs into exocad."]]},
     "v08": {l:"en", c:[[0,2.1,"Today I'd like to talk about a topic"],[2.1,3.7,"that really worries me:"],[3.7,5.4,"animal testing."],[5.5,7.8,"I don't understand why"],[7.8,10.0,"nobody talks about it everywhere."],[10.2,11.7,"Recently I asked…"]]},
     "v13": {l:"en", c:[[0,2.6,"On vacation I went to southern Italy,"],[2.6,4.0,"to the island of Sicily."],[4.0,6.2,"Near the town of Castellammare del Golfo"],[6.2,8.2,"there are the Terme Segestane springs."],[8.3,10.1,"So I come out of the water, look at"],[10.1,11.9,"my hand and see that my ring…"]]},
-    "v14": {l:"en", c:[[0,2.4,"…to sing along: “golden billion”"],[4.3,6.4,"“They wounded my soul”"],[8.7,12.4,"“Golden billion”"]]},
-    "v15": {l:"en", c:[[0,1.6,"…that, most likely,"],[1.6,3.7,"statistically, a woman like that,"],[3.7,5.9,"who is pregnant"],[5.9,7.6,"and has no husband, he bailed,"],[7.6,11.6,"is probably some kind of outcast unit of society."],[11.7,12.4,"Why?"]]},
     "v16": {l:"en", c:[[0,2.9,"Or Elon Musk, who was simply persistent,"],[2.9,5.8,"and that's why he has so many projects"],[5.8,7.0,"and is so rich."],[7.0,9.6,"Just work hard."],[9.7,12.9,"And if it doesn't work out, you didn't try hard enough."],[12.95,16.0,"If you're a woman who hit the glass ceiling"],[16.0,18.0,"and couldn't reach your goal,"],[18.0,20.2,"you didn't try hard enough."]]},
     "v17": {l:"en", c:[[0.1,2.5,"Rue, for example, plays the part of Moses."],[2.7,5.2,"At the start of the season she literally walks through the desert"],[5.2,7.6,"and comes across a Christian family's home,"],[7.75,10.5,"but leaves it: she has business of her own."],[10.8,13.7,"“The Lord saw how great the evil of mankind was on the earth,"],[13.9,16.8,"and that all their thoughts were set on evil.”"],[17.0,19.5,"I think that's a nod to the whole series."],[19.5,22.4,"Everyone had evil thoughts at some point."],[22.5,25.6,"In the end God spoke to Rue, as He did to Moses,"],[25.6,27.9,"through a bush that burns but is not consumed."]]},
     "v09": {l:"ru", c:[[0,3.9,"И охотники с лицензией могут стрелять в фурри без предупреждения."],[3.94,5.3,"Дальше — лучше."],[5.3,7.2,"В открытом мире можно наткнуться,"],[7.2,9.35,"как копы ловят парня в костюме лисы."],[9.4,11.3,"Прожекторы с вертолётов, всё как надо."]]},
@@ -459,7 +455,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     const card = mk("article","card"); card.dataset.cat = w.cat;
     const fr = mk("button","frame"); fr.type="button"; fr.setAttribute("aria-expanded","false");
     const v = document.createElement("video");
-    v.src = "teasers/" + w.f + ".mp4"; v.poster = "posters/" + w.f + ".jpg";
+    v.src = "clips/" + w.f + ".mp4"; v.poster = "posters/" + w.f + ".jpg";
     v.muted = true; v.loop = true; v.playsInline = true; v.preload = "none"; v.setAttribute("playsinline","");
     const snd = mk("span","snd");
     fr.append(v, snd);
@@ -494,6 +490,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   },{threshold:.35}) : null;
   if (io) cards.forEach(c=>io.observe(c.v));
 
+  document.querySelectorAll(".filters button").forEach(b=>{ const f=b.dataset.f; b.hidden = f!=="all" && f!=="covers" && !WORK.some(w=>w.cat===f); });
   document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{
     const f=b.dataset.f; closeVideo();
     document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed", String(x===b)));
