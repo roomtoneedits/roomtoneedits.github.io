@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-BRwymxA4m5RqjQVqvScTPw02synqcFZaGB0acLfR5ug='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/touch.png"><meta name="theme-color" content="#f4f1ea"><meta property="og:type" content="website"><meta property="og:title" content="room tone."><meta property="og:description" content="Video editing studio. Reels, Shorts, TikTok and long-form."><meta property="og:url" content="https://roomtoneedits.github.io/"><meta property="og:image" content="https://roomtoneedits.github.io/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ykP8f5Bk1dS9LuJVErhHtZw1dIP/F53EKgfpJJCh2RQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style><link rel="icon" type="image/png" href="img/icon.png"><link rel="apple-touch-icon" href="img/touch.png"><meta name="theme-color" content="#f4f1ea"><meta property="og:type" content="website"><meta property="og:title" content="room tone."><meta property="og:description" content="Video editing studio. Reels, Shorts, TikTok and long-form."><meta property="og:url" content="https://roomtoneedits.github.io/"><meta property="og:image" content="https://roomtoneedits.github.io/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <title>room tone.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Room Tone — short-form video editing studio. Reels, Shorts, TikTok and long-form for creators, brands and experts.">
@@ -191,7 +191,26 @@ html[lang="ru"] .en-only, html[lang="en"] .ru-only{display:none}
 .calc .t{display:inline-flex;align-items:center}
 .calc .lbl .val{font:800 18px var(--display);text-transform:none;letter-spacing:-.01em;color:var(--ink)}
 .calc .seg label>span{padding:10px 16px;font-size:13px}
-.calc{gap:26px}
+.calc{gap:30px}
+.calc .lbl{justify-content:flex-start}
+.calc .qs{position:relative}
+.calc .hint{position:absolute;z-index:3;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .35s ease,transform .35s ease}
+.calc .qs.cur .hint{opacity:1;transform:none}
+.calc.out .hint svg.up,.calc:not(.out) .hint svg:not(.up){display:none}
+.calc .hint>div{display:flex;flex-direction:column;align-items:flex-start}
+.calc .hint .script{font-size:clamp(20px,2.2vw,25px);line-height:1.1;transform:rotate(-4deg);display:block}
+.calc .hint svg{fill:none;stroke:var(--wine);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.calc.out .hint{left:calc(100% + 66px);top:-14px;width:230px}
+.calc.out .hint>div{flex-direction:column-reverse}
+.calc.out .hint svg{width:120px;height:62px;margin:-2px 0 0 -96px;transform:scaleY(-1) rotate(8deg)}
+.calc:not(.out) .hint{position:fixed;left:50%;bottom:16px;width:max-content;max-width:calc(100vw - 32px);transform:translate(-50%,12px);background:var(--paper);border:1.5px solid var(--wine);border-radius:14px;padding:8px 14px 10px;box-shadow:0 10px 28px -12px rgba(0,0,0,.35)}
+.calc:not(.out).seen .qs.cur .hint{opacity:1;transform:translate(-50%,0)}
+.calc:not(.out):not(.seen) .hint{opacity:0}
+.calc:not(.out) .hint>div{flex-direction:row;align-items:center;gap:8px}
+.calc:not(.out) .hint .script{font-size:19px;transform:none}
+.calc:not(.out) .hint svg{width:22px;height:22px;transform:none}@media (prefers-reduced-motion:reduce){.calc .hint{transition:none}}.incl{margin:4px 0 0;font:500 13px var(--mono);color:var(--ink-2)}
+.promo{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:18px;padding:8px 14px;background:var(--hi);color:var(--ink);text-decoration:none;font:700 12.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.promo b{color:var(--red)}
 .calc .t span{font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);font-size:13px}
 .total .per{margin:0 0 10px}
 
@@ -282,6 +301,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       <i style="--c:#f07a1a;--s:10px;top:22%;left:12%"></i>
     </div>
     <div class="wrap">
+      <a class="promo" href="#prices"><b data-ru="★ новогодняя акция">★ new year deal</b><span data-ru="8 видео одного типа −15% · 12 видео −20%">8 videos of one type −15% · 12 videos −20%</span></a>
       <div class="eyebrow up"><span data-ru="студия видеомонтажа">video editing studio</span><span class="hl" data-ru="reels · shorts · tiktok · длинные видео">reels · shorts · tiktok · long-form</span></div>
       <h1 class="word" aria-label="room tone.">room tone<span class="dot">.</span>
         <svg class="scribble" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path d="M10 250 C 220 120, 380 40, 610 18 C 760 4, 980 20, 940 58 C 900 98, 420 150, 300 168 C 230 178, 520 120, 770 76 C 860 60, 880 74, 760 104 C 640 134, 560 150, 690 150 C 820 150, 980 132, 1000 128"/></svg>
@@ -335,49 +355,63 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
           <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path d="M40 280 C 300 60, 520 20, 740 30 C 980 40, 1000 70, 860 96 C 640 136, 380 170, 330 160 C 300 150, 560 100, 820 70 C 900 62, 860 96, 700 126 C 560 152, 760 150, 1010 120"/></svg>
         </h2>
 
+        <p class="incl" data-ru="В цену уже входит: нарезка, чистка звука, музыка и простые субтитры.">Always included: cutting, audio cleanup, music and simple subtitles.</p>
         <div class="block">
           <form class="calc" id="calc">
-            <fieldset>
-              <legend><span class="t"><span data-ru="какое видео">which video</span></span></legend>
+            <fieldset class="qs">
+              <legend data-ru="Формат видео">Video format</legend>
+              <div class="hint" aria-hidden="true"><div><svg class="up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V5 M6 11 L12 5 L18 11"/></svg><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M115 10 Q 40 6 14 56"/><path d="M25.8 48.4 L14 56 L13.3 42"/></svg><span class="script" data-ru="Какое видео нужно смонтировать?">What video do you need edited?</span></div></div>
               <div class="seg">
-                <label><input type="radio" name="c-type" value="s" checked><span>reels / shorts / tiktok</span></label>
-                <label><input type="radio" name="c-type" value="l"><span data-ru="длинное видео для YouTube">long-form for YouTube</span></label>
+                <label><input type="radio" name="c-type" value="s"><span data-ru="reels / shorts / tiktok">reels / shorts / tiktok</span></label>
+                <label><input type="radio" name="c-type" value="l"><span data-ru="длинное видео">long-form video</span></label>
               </div>
-            </fieldset>
-            <div>
-              <label class="lbl" for="c-len"><span class="t"><span data-ru="длина">length</span></span><b class="val" id="c-len-o"></b></label>
+            </fieldset>            <fieldset class="qs">
+              <legend data-ru="Длина видео">Video length</legend>
+              <div class="hint" aria-hidden="true"><div><svg class="up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V5 M6 11 L12 5 L18 11"/></svg><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M115 10 Q 40 6 14 56"/><path d="M25.8 48.4 L14 56 L13.3 42"/></svg><span class="script" data-ru="Какой длины видео?">How long is the video?</span></div></div>
+              <label class="lbl" for="c-len"><b class="val" id="c-len-o"></b></label>
               <input type="range" id="c-len" min="1" max="6" step="1" value="1" aria-describedby="c-len-h">
               <p class="fine" id="c-len-h"></p>
-            </div>
-            <fieldset>
-              <legend><span class="t"><span data-ru="что ещё нужно">anything extra</span></span><span data-ru="если ничего, пропусти">skip if nothing</span></legend>
-              <div class="opts">
-                <label class="opt"><input type="checkbox" data-pct="30" data-x="mat"><i></i><span data-ru="добавить стоки и картинки">add stock footage &amp; images</span><span class="pr"></span></label>
-                <label class="opt"><input type="checkbox" data-pct="50" data-x="mat"><i></i><span><span data-ru="собрать видеоряд с нуля">build the visuals from scratch</span><small data-ru="если есть только голос">if you only have a voice track</small></span><span class="pr"></span></label>
-                <label class="opt"><input type="checkbox" data-pct="60"><i></i><span data-ru="анимация и графика">animation &amp; graphics</span><span class="pr"></span></label>
-                <label class="opt"><input type="checkbox" data-pct="30"><i></i><span data-ru="саунд-дизайн">sound design</span><span class="pr"></span></label>
-                <label class="opt"><input type="checkbox" data-pct="30"><i></i><span><span data-ru="много исходников">lots of raw footage</span><small data-ru="часы материала, отбор дублей">hours of material to sort through</small></span><span class="pr"></span></label>
-                <label class="opt"><input type="checkbox" data-pct="30"><i></i><span data-ru="срочно, за 24 часа">rush, within 24 hours</span><span class="pr"></span></label>
+            </fieldset>            <fieldset class="qs">
+              <legend data-ru="Дополнительные материалы">Extra footage</legend>
+              <div class="hint" aria-hidden="true"><div><svg class="up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V5 M6 11 L12 5 L18 11"/></svg><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M115 10 Q 40 6 14 56"/><path d="M25.8 48.4 L14 56 L13.3 42"/></svg><span class="script" data-ru="Исходники ваши или что-то нужно найти?">Is all the footage yours, or should I find some?</span></div></div>
+              <div class="seg">
+                <label><input type="radio" name="c-mat" data-pct="0"><span data-ru="все исходники пришлю">I&#39;ll send all the footage</span></label>
+                <label><input type="radio" name="c-mat" data-pct="30"><span data-ru="найти дополнительно картинки и видео">find extra images &amp; clips</span></label>
+                <label><input type="radio" name="c-mat" data-pct="50"><span data-ru="собрать видео с нуля">build the video from scratch</span></label>
               </div>
-            </fieldset>
-            <div class="total">
+            </fieldset>            <fieldset class="qs">
+              <legend data-ru="Анимации, моушн-дизайн и саунд-дизайн">Animation, motion &amp; sound design</legend>
+              <div class="hint" aria-hidden="true"><div><svg class="up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V5 M6 11 L12 5 L18 11"/></svg><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M115 10 Q 40 6 14 56"/><path d="M25.8 48.4 L14 56 L13.3 42"/></svg><span class="script" data-ru="Анимировать текст, графику, переходы, добавить вжухи?">Animated text, graphics, transitions, whooshes?</span></div></div>
+              <div class="seg">
+                <label><input type="radio" name="c-anim" data-pct="0"><span data-ru="нет">no</span></label>
+                <label><input type="radio" name="c-anim" data-pct="90"><span data-ru="да">yes</span></label>
+              </div>
+            </fieldset>            <fieldset class="qs">
+              <legend data-ru="Сроки">Deadline</legend>
+              <div class="hint" aria-hidden="true"><div><svg class="up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V5 M6 11 L12 5 L18 11"/></svg><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M115 10 Q 40 6 14 56"/><path d="M25.8 48.4 L14 56 L13.3 42"/></svg><span class="script" data-ru="Как быстро нужно видео?">How soon do you need it?</span></div></div>
+              <div class="seg">
+                <label><input type="radio" name="c-rush" data-pct="0"><span id="c-rush-0">within 48 hours</span></label>
+                <label><input type="radio" name="c-rush" data-pct="30"><span id="c-rush-1">within 24 hours</span></label>
+              </div>
+            </fieldset>            <fieldset class="qs">
+              <legend data-ru="Обложка">Cover</legend>
+              <div class="hint" aria-hidden="true"><div><svg class="up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V5 M6 11 L12 5 L18 11"/></svg><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M115 10 Q 40 6 14 56"/><path d="M25.8 48.4 L14 56 L13.3 42"/></svg><span class="script" data-ru="Нужна обложка для видео?">Need a cover for the video?</span></div></div>
+              <div class="seg">
+                <label><input type="radio" name="c-cov" value="0"><span data-ru="нет">no</span></label>
+                <label><input type="radio" name="c-cov" value="1"><span data-ru="да">yes</span></label>
+              </div>
+            </fieldset>            <div class="total">
               <div><div class="per" data-ru="примерно, за одно видео">approx., per video</div><div class="sum" aria-live="polite"><mark id="c-sum"></mark></div></div>
               <a href="#contact" data-ru="узнать точную цену →">get an exact quote →</a>
             </div>
           </form>
-        </div>        <div class="block">
-          <h3 data-ru="обложки">covers</h3>
-          <div class="tier"><b data-ru="вертикальная обложка 9:16">vertical cover 9:16</b><span class="p" data-ru="от 600&nbsp;₽">from $7</span></div>
-          <div class="tier"><b data-ru="горизонтальное превью 16:9">horizontal thumbnail 16:9</b><span class="p" data-ru="от 900&nbsp;₽">from $11</span></div>
         </div>
         <div class="block">
           <h3 data-ru="условия">terms</h3>
           <ul class="terms">
-            <li data-ru="В цену уже входит: нарезка, чистка звука, музыка, простые субтитры">Always included: cutting, audio cleanup, music, simple subtitles</li>
-            <li data-ru="8 видео одного типа: −15%, 12 видео: −20%">8 videos of one type: −15%, 12 videos: −20%</li>
             <li data-ru="2 круга правок уже в цене. Каждый следующий круг — +20% к стоимости видео">2 rounds of revisions included, each extra round +20% of the video price</li>
             <li data-ru="−10%, если можно показать видео в портфолио">−10% if I can show the video in my portfolio</li>
-            <li data-ru="Оплата: 100% предоплата до начала работы">Payment: 100% upfront, before work starts</li>
+            <li data-ru="Оплата: 50% предоплата, 50% после сдачи видео">Payment: 50% upfront, 50% on delivery</li>
             <li data-ru="Оплата переводом в рублях">Payment in USDT</li>
           </ul>
         </div>
@@ -559,7 +593,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   function labels(){ cards.forEach(c=>{ c.snd.textContent = c.v.muted ? T[lang].off : T[lang].on; }); }
   function activate(c){
     if (active === c) return;
-    if (active){ active.v.pause(); active.fr.classList.remove("live"); }
+    if (active){ const v = active.v; v.pause(); active.fr.classList.remove("live"); if (v.readyState < 2){ v.preload = "none"; v.load(); } }
     active = c;
     if (c){ if (c.v.preload === "none") c.v.preload = "auto"; c.v.play().catch(()=>{}); c.fr.classList.add("live"); }
   }
@@ -571,6 +605,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       if (c.card.hidden || c.card.closest("[hidden]")) return;
       const r = c.fr.getBoundingClientRect(); if (r.bottom < 60 || r.top > innerHeight || !r.height) return;
       const d = Math.abs(r.top + r.height/2 - my) + Math.abs(r.left + r.width/2 - mx)*.35;
+      if (c === active) d -= 120; // keep the playing one unless another is clearly closer: stops two cards in a row from flickering
       if (d < bd){ bd = d; best = c; }
     });
     activate(best);
@@ -687,24 +722,37 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       en:{k:1/83, r:1, f:n => "$" + Math.round(n).toLocaleString("en-US")}
     };
     const TX = {
-      ru:{ first:{s:"до 30 секунд", l:"до 10 минут"}, next:{s:"каждые следующие 30 секунд", l:"каждые следующие 5 минут"}, cap:". Длиннее 60 минут: напиши мне, посчитаю отдельно",
+      ru:{ first:{s:"до 30 секунд", l:"до 10 минут"}, next:{s:"каждые следующие 30 секунд", l:"каждые следующие 5 минут"}, cap:"",
            len:(t,n) => t==="l" ? n*5 + "\u00a0минут" : (n*30 < 60 ? "30 секунд" : Math.floor(n/2) + "\u00a0мин" + (n%2 ? " 30\u00a0сек" : "")) },
-      en:{ first:{s:"up to 30 seconds", l:"up to 10 minutes"}, next:{s:"each extra 30 seconds", l:"each extra 5 minutes"}, cap:". Over 60 minutes: message me for a quote",
+      en:{ first:{s:"up to 30 seconds", l:"up to 10 minutes"}, next:{s:"each extra 30 seconds", l:"each extra 5 minutes"}, cap:"",
            len:(t,n) => t==="l" ? n*5 + "\u00a0min" : (n*30 < 60 ? "30 sec" : Math.floor(n/2) + "\u00a0min" + (n%2 ? " 30\u00a0sec" : "")) }
     };
+    const COVER = {s:600, l:900};
+    const RUSH = { ru:{s:["до 48 часов","до 24 часов"], l:["1–2 недели","до 5 дней"]}, en:{s:["within 48 hours","within 24 hours"], l:["1–2 weeks","within 5 days"]} };
     let type = "s";
-    f.querySelectorAll("input[data-x]").forEach(i => i.addEventListener("change", () => { if (i.checked) f.querySelectorAll(`input[data-x="${i.dataset.x}"]`).forEach(o => { if (o !== i) o.checked = false; }); }));
     function render(){
       const l = document.documentElement.lang === "ru" ? "ru" : "en", C = CUR[l], X = TX[l];
-      const t = f.querySelector("input[name=c-type]:checked").value;
+      const tc = f.querySelector("input[name=c-type]:checked"), t = tc ? tc.value : "s";
       if (t !== type){ type = t; Object.assign(len, {min:CFG[t].min, max:CFG[t].max}); len.value = CFG[t].min; }
+      $("c-rush-0").textContent = RUSH[l][type][0]; $("c-rush-1").textContent = RUSH[l][type][1];
       const G = CFG[type], money = rub => C.f(Math.round(rub * C.k / C.r) * C.r);
       const n = +len.value; lenO.textContent = X.len(type, n);
       lenH.textContent = X.first[type] + " — " + money(G.base) + ", " + X.next[type] + " +" + money(G.step) + (type === "l" ? X.cap : "");
       const rub = G.base + (n - G.min) * G.step; let pct = 0;
-      f.querySelectorAll(".opt input").forEach(i => { i.closest(".opt").querySelector(".pr").textContent = "+" + money(rub * i.dataset.pct / 100); if (i.checked) pct += +i.dataset.pct; });
-      sum.textContent = money(rub * (1 + pct / 100));
+      f.querySelectorAll("input[data-pct]:checked").forEach(i => { pct += +i.dataset.pct; });
+      const cc = f.querySelector("input[name=c-cov]:checked"), cov = cc && cc.value === "1" ? COVER[type] : 0;
+      sum.textContent = money(rub * (1 + pct / 100) + cov);
+    }    // hint walks through the steps: it shows on the first step the visitor has not touched yet
+    const steps = [...f.querySelectorAll(".qs")], done = new Set();
+    const rc = f.closest(".receipt");
+    function hint(){
+      const cur = steps.find(x => !done.has(x)); steps.forEach(x => x.classList.toggle("cur", x === cur));
+      f.classList.toggle("out", rc.getBoundingClientRect().right + 250 < document.documentElement.clientWidth);
     }
+    const mark = e => { const st = e.target.closest(".qs"); if (st && !done.has(st)){ done.add(st); hint(); } };
+    f.addEventListener("change", mark); len.addEventListener("pointerup", mark); len.addEventListener("keyup", mark);
+    addEventListener("resize", hint); hint();
+    if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => f.classList.toggle("seen", e.isIntersecting)), {rootMargin:"-20% 0px -30% 0px"}).observe(f); else f.classList.add("seen");
     f.addEventListener("input", render); f.addEventListener("change", render); f.addEventListener("submit", e => e.preventDefault());    calcRender = render;
   })();
   const pairs = [...document.querySelectorAll("[data-ru]")].map(e=>({e, en:e.innerHTML, ru:e.dataset.ru}));
